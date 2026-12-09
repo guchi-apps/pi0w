@@ -34,7 +34,7 @@ jobs:
   version-tag-check:
     needs: authorize
     if: needs.authorize.outputs.allowed == 'true'
-    uses: guchi-apps/issue-deck/.github/workflows/reusable-version-tag-check.yml@workflows/v58
+    uses: guchi-apps/issue-deck/.github/workflows/reusable-version-tag-check.yml@workflows/v59
     with:
       version-file: version.json
       version-query: .version

@@ -39,9 +39,9 @@ jobs:
   review:
     needs: authorize
     if: needs.authorize.outputs.allowed == 'true'
-    uses: guchi-apps/issue-deck/.github/workflows/reusable-claude-review-develop.yml@workflows/v59
+    uses: guchi-apps/issue-deck/.github/workflows/reusable-claude-review-develop.yml@workflows/v60
     with:
-      prompts-ref: workflows/v59
+      prompts-ref: workflows/v60
       enable-auto-merge: true
       dependency-check: any
       risk-paths: |

@@ -40,8 +40,9 @@ jobs:
     needs: authorize
     # 共有版はmainへのマージでDone/closeする。Piは配布・実機検証後に完了を記録する。
     if: ${{ needs.authorize.outputs.allowed == 'true' && !(github.event_name == 'pull_request' && github.event.action == 'closed' && github.event.pull_request.base.ref == 'main') }}
-    uses: guchi-apps/issue-deck/.github/workflows/reusable-issue-labels.yml@workflows/v63
+    uses: guchi-apps/issue-deck/.github/workflows/reusable-issue-labels.yml@workflows/v64
     permissions:
+      id-token: write
       issues: write
       pull-requests: write
       contents: write
